@@ -1,0 +1,76 @@
+html,
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
+    color: white;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("images/contact.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    filter: none !important;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: left;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    body {
+        padding: 5px;
+        font-size: 15px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 2px;
+        font-size: 13px;
+    }
+
+    table {
+        font-size: 12px;
+        display: block;
+        overflow-x: auto;
+        width: 100%;
+    }
+
+    th,
+    td {
+        padding: 4px;
+        white-space: nowrap;
+    }
+}
